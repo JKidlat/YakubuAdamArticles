@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Environment variables (NEVER commit real keys)
+.env
+.env.local
+.env.*.local
+
+# Firebase local cache & project bindings (use .firebaserc.example as template)
+.firebase/
+.firebaserc
+firebase-debug.log
+firebase-debug.*.log
+
+# Supabase local temp state
+supabase/.temp/
+supabase/.branches/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json

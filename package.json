@@ -1,0 +1,21 @@
+{
+  "name": "yakubu-adam-publications",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Academic publications and article management platform for Yakubu Adam",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-sitemap.mjs && vite build",
+    "preview": "vite preview",
+    "sitemap": "node scripts/generate-sitemap.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "dompurify": "^3.2.4",
+    "quill": "^2.0.3"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
