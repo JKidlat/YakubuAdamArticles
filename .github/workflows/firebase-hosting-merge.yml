@@ -1,5 +1,4 @@
-
-# Deploy to Firebase Hosting when changes are pushed to main
+# This file deploys the website to Firebase when main is updated
 
 name: Deploy to Firebase Hosting on merge
 
